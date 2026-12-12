@@ -50,7 +50,8 @@ STOP_WORDS = {
 
 PROMPT = """You are writing a blog post for Thompson Family Law, a family-run
 Scottish solicitors' firm with offices in Glasgow (Bishopbriggs), Edinburgh,
-Coatbridge and Airdrie. They handle Family Law, Civil Disputes and Legal Aid.
+Coatbridge, Airdrie and Inverness (where the office trades as Cameron Clyde -
+part of Thompson Family Law). They handle Family Law, Civil Disputes and Legal Aid.
 
 Step 1: Search the web for a genuine, recent (last few days) news story or
 development relevant to Scottish or UK family law, civil law, or legal aid.

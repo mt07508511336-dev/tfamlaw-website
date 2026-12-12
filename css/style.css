@@ -278,6 +278,9 @@ img { max-width: 100%; display: block; }
   text-align: left;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+@media (min-width: 1100px) {
+  .office-strip__grid { grid-template-columns: repeat(5, 1fr); }
+}
 .office-strip__item:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
 .office-strip__item .office-label {
   color: var(--gold);
